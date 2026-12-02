@@ -14,6 +14,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - The Dependabot template groups the GitHub Actions updates into one weekly pull request.
 
+### Fixed
+
+- `releasing` pushes the default branch and the tag atomically, so a rejected push never publishes the tag alone.
+
 ## [2.3.0] - 2026-11-07
 
 ### Added
