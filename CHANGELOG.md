@@ -10,6 +10,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - `scaffolding-repos` audits code scanning, the default workflow token permissions, and a ruleset that blocks force-pushes to the default branch.
 
+### Changed
+
+- The Dependabot template groups the GitHub Actions updates into one weekly pull request.
+
 ## [2.3.0] - 2026-11-07
 
 ### Added
