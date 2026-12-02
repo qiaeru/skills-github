@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-12-02
+
 ### Added
 
 - `scaffolding-repos` audits code scanning, the default workflow token permissions, and a ruleset that blocks force-pushes to the default branch.
