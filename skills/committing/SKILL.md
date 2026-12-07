@@ -5,7 +5,7 @@ description: Run the pre-commit and pre-push checklist of the owner's public Git
 
 # Pre-commit / pre-push checklist
 
-Run before every commit and push, including the ones that look trivial. Steps 2 to 5 edit the worktree (comments, docs, `CLAUDE.md`, CHANGELOG), so run them before staging anything; step 1 holds the rules the commit and the push then follow. The other github skills point here for the shared rules (steps 0, 1, and 5) instead of restating them. These rules are defaults for the common case: when a repo's own conventions (its `CLAUDE.md`, its existing docs, its history) say otherwise, follow the repo.
+Run before every commit and push, including the ones that look trivial. Steps 2 to 5 edit the worktree (comments, docs, `CLAUDE.md`, CHANGELOG), so run them before staging anything; step 1 holds the rules the commit and the push then follow. The `releasing` and `scaffolding-repos` skills point here for the shared rules (steps 0, 1, and 5) instead of restating them. These rules are defaults for the common case: when a repo's own conventions (its `CLAUDE.md`, its existing docs, its history) say otherwise, follow the repo.
 
 ## 0. Write in the repo's language
 
