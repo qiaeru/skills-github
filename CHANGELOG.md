@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- `committing` passes the `Co-Authored-By` trailer with `git commit --trailer`, so it always lands last, after a `Fixes #N` footer.
+
 ## [2.4.0] - 2026-12-02
 
 ### Added
