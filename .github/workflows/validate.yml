@@ -3,6 +3,9 @@
 # manifests last. npx pulls the latest Claude Code CLI, so a CLI-side
 # regression can turn the job red with no change in the repo, which is
 # intended, and the weekly trigger catches it between two pushes.
+# markdownlint-cli2 is pinned instead, so a new lint rule never turns the
+# job red on its own; Dependabot cannot see an npx version, so bump it by
+# hand, here and in the CLAUDE.md command.
 name: validate
 
 on:
@@ -29,6 +32,6 @@ jobs:
       - name: Check the repo invariants
         run: node .github/scripts/validate.mjs
       - name: Check the markdown hygiene
-        run: npx -y markdownlint-cli2
+        run: npx -y markdownlint-cli2@0.24.2
       - name: Validate the plugin manifests
         run: npx -y @anthropic-ai/claude-code plugin validate .
