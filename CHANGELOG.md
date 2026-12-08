@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - `committing` waits for a pull request's checks before merging it, since only the required ones block the merge.
 - `committing` and `releasing` read the log of the failed steps when a CI run turns red, and keep the run's watch output to the relevant steps.
+- `releasing` stops before tagging when the version tag already exists on the remote.
 
 ### Changed
 
