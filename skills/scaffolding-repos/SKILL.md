@@ -77,7 +77,7 @@ gh api repos/{owner}/{repo}/rulesets
 
 Report what is off and offer to enable it. Each item changes the live repo, so apply only what the owner approves:
 
-- Secret scanning and push protection: run `gh api -X PATCH repos/{owner}/{repo} --input <file>` on a file holding `{"security_and_analysis": {"secret_scanning": {"status": "enabled"}, "secret_scanning_push_protection": {"status": "enabled"}}}`. Repo-level push protection is off by default, and the owner's account-level protection only covers their own pushes.
+- Secret scanning and push protection: `gh repo edit --enable-secret-scanning --enable-secret-scanning-push-protection`. Repo-level push protection is off by default, and the owner's account-level protection only covers their own pushes.
 - Dependabot security updates: `gh api -X PUT repos/{owner}/{repo}/vulnerability-alerts`, then the same call on `automated-security-fixes`. The `cooldown` of step 4 does not delay these.
 - Private vulnerability reporting: `gh api -X PUT repos/{owner}/{repo}/private-vulnerability-reporting`, which gives a reporter a private channel instead of a public issue.
 - Code scanning: when the default-setup read lists `languages` and its `state` is `not-configured`, run `gh api -X PATCH repos/{owner}/{repo}/code-scanning/default-setup -f state=configured`. CodeQL is free on a public repo and also analyzes the workflows themselves (the `actions` language), so a repo with only workflows qualifies.
