@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/),
 
 ## [Unreleased]
 
+## [2.6.0] - 2026-12-28
+
 ### Added
 
 - `committing` marks a breaking change with `**Breaking:**` in the CHANGELOG, as Keep a Changelog 2.0.0 recommends, and `releasing` reads it as a major bump.
@@ -214,7 +216,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/),
 - `Repo profile` marker convention (`Lock:` and `Docs language:`) so the skills adapt to locked or free repos and to English or French docs.
 - Generic templates installed by `scaffolding-repos`: a `.gitignore` (Claude, OS and IDE files), an LF `.gitattributes`, and a Keep a Changelog / SemVer `CHANGELOG.md` in the repo's single language.
 
-[Unreleased]: https://github.com/qiaeru/skills-github/compare/v2.5.0...HEAD
+[Unreleased]: https://github.com/qiaeru/skills-github/compare/v2.6.0...HEAD
+[2.6.0]: https://github.com/qiaeru/skills-github/compare/v2.5.0...v2.6.0
 [2.5.0]: https://github.com/qiaeru/skills-github/compare/v2.4.0...v2.5.0
 [2.4.0]: https://github.com/qiaeru/skills-github/compare/v2.3.0...v2.4.0
 [2.3.0]: https://github.com/qiaeru/skills-github/compare/v2.2.1...v2.3.0
