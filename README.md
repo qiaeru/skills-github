@@ -72,7 +72,7 @@ The repo carries a `.claude-plugin/` manifest, so Claude Code can install it dir
 /plugin install skills-github@skills-github
 ```
 
-The plugin brings the three skills with it. Its `version` follows the repo's releases, bumped by `releasing` alongside the CHANGELOG. When a new version is published, update with `/plugin update skills-github`, or let Claude Code's automatic update pick it up, instead of re-copying anything.
+The plugin brings the three skills with it. Its `version` follows the repo's releases, bumped by `releasing` alongside the CHANGELOG. When a new version is published, run `claude plugin update skills-github@skills-github` in your shell, or select **Update now** on the **Installed** tab of `/plugin`. Automatic updates are off by default for this kind of marketplace: turn them on from the **Marketplaces** tab of `/plugin`.
 
 ### By copying the folders (fallback)
 
@@ -82,15 +82,15 @@ The repo is organized so each skill copies as one block. The [skills/](skills/) 
 
 To install them in a project, copy the three folders into that project's `.claude/skills/` directory, creating that directory if it does not exist. For an installation that applies to all your projects, copy the same folders into `~/.claude/skills/` instead.
 
-When you change a skill in this repo, re-copy its folder into the target project's `.claude/skills/` (or its global equivalent) and restart Claude Code, since skill content is not hot-reloaded.
+When you change a skill in this repo, re-copy its folder into the target project's `.claude/skills/` (or its global equivalent). Claude Code picks up the change within the current session.
 
 ### First run
 
-Restart Claude Code so the skills are detected, then confirm they were picked up: ask Claude for the list of available skills, or, in the target repo, ask it to "scaffold this repo with `scaffolding-repos`" and watch it lay down the generic files with their comments in the repo's language. If instead Claude improvises its own `.gitignore`, the skills were not detected: check the plugin install (or re-copy the folders into `.claude/skills/`) and restart Claude Code.
+After installing or updating the plugin, run `/reload-plugins` or start a new session. Then confirm the skills were picked up: ask Claude for the list of available skills, or, in the target repo, ask it to "scaffold this repo with `scaffolding-repos`" and watch it lay down the generic files with their comments in the repo's language. If instead Claude improvises its own `.gitignore`, the skills were not detected: check the plugin install (or re-copy the folders into `.claude/skills/`) and start a new session.
 
 ## Usage
 
-Once the skills are installed and Claude Code is restarted, Claude uses them in three ways.
+Once the skills are installed, Claude uses them in three ways.
 
 - When you name a skill explicitly ("run `committing` before I push", "cut a release with `releasing`", "scaffold this repo with `scaffolding-repos`"), Claude loads its `SKILL.md` and follows the checklist step by step. This is the most reliable path when you want the full pass.
 - When you ask for the underlying action without naming the skill ("commit this", "ship a new version", "set up the repo files"), Claude recognizes the context from the skill's `description` frontmatter and invokes it on its own. You can confirm by asking which skill it just applied.

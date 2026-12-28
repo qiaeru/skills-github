@@ -17,6 +17,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/),
 - The `CHANGELOG.md` template follows Keep a Changelog 2.0.0.
 - `releasing` passes a Release's files to `gh release create`, which uploads them to a draft first, so a repo with immutable releases needs no separate procedure.
 
+### Fixed
+
+- The README and `releasing` give the documented command to update the plugin, and say that automatic updates are off by default. The README no longer asks for a restart after each change to a skill.
+
 ## [2.5.0] - 2026-12-08
 
 ### Added
