@@ -32,6 +32,6 @@ jobs:
       - name: Check the repo invariants
         run: node .github/scripts/validate.mjs
       - name: Check the markdown hygiene
-        run: npx -y markdownlint-cli2@0.24.2
+        run: npx -y markdownlint-cli2@0.25.0
       - name: Validate the plugin manifests
         run: npx -y @anthropic-ai/claude-code plugin validate .
