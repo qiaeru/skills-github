@@ -6,6 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/),
 
 ## [Unreleased]
 
+### Added
+
+- `committing` marks a breaking change with `**Breaking:**` in the CHANGELOG, as Keep a Changelog 2.0.0 recommends, and `releasing` reads it as a major bump.
+- `releasing` keeps the comparison links at the bottom of the CHANGELOG up to date, and adds them on a first release.
+
+### Changed
+
+- The three skills are about 40% shorter: they drop what recent models already do unprompted and keep the owner's conventions and the warnings about `git`, `gh`, and the GitHub API.
+- The `CHANGELOG.md` template follows Keep a Changelog 2.0.0.
+- `releasing` passes a Release's files to `gh release create`, which uploads them to a draft first, so a repo with immutable releases needs no separate procedure.
+
 ## [2.5.0] - 2026-12-08
 
 ### Added
